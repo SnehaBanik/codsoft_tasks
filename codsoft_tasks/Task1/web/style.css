@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px; font-family: system-ui, sans-serif; color: #f7f5ff; background: radial-gradient(ellipse at top left, #443178, #17152e 55%, #101525); }
+.game { width: min(100%, 520px); padding: 32px; background: #222039; border: 1px solid #51476e; border-radius: 24px; box-shadow: 0 20px 60px #0005; }
+.eyebrow { color: #b7a5ff; letter-spacing: .18em; font-size: .72rem; font-weight: 700; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.1; margin: 12px 0; }
+.subtitle, .foot, .attempt-label, .stats span { color: #c5c1d9; }
+.subtitle { margin: 0 0 24px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 24px; }
+.stats div { background: #302b4b; padding: 12px; border-radius: 12px; text-align: center; }
+.stats span, .stats strong { display: block; }
+.stats span { font-size: .8rem; }
+.stats strong { font-size: 1.5rem; }
+.attempt-label { display: flex; justify-content: space-between; font-size: .9rem; }
+.track { height: 8px; border-radius: 10px; background: #433c60; margin-top: 8px; overflow: hidden; }
+#bar { width: 100%; height: 100%; background: #ac93ff; transition: width .25s ease; }
+#message { padding: 14px; min-height: 52px; border-radius: 10px; background: #302b4b; margin: 20px 0; }
+#message.win { color: #a7f3d0; background: #173e37; }
+#message.loss { color: #fecaca; background: #4b2838; }
+label { display: block; margin-bottom: 8px; font-weight: 600; }
+input { width: 100%; padding: 13px; border: 1px solid #72678e; border-radius: 10px; background: #19172d; color: white; font: inherit; }
+button { font: inherit; font-weight: 600; cursor: pointer; border: 0; border-radius: 10px; padding: 12px 18px; color: white; background: #7455d9; transition: transform .15s, background .15s; }
+button:hover:not(:disabled) { transform: translateY(-2px); background: #886bea; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+#submit { width: 100%; margin-top: 12px; }
+.actions { display: flex; gap: 10px; margin-top: 12px; }
+.actions button { flex: 1; }
+#restart { background: #3c3557; }
+.foot { font-size: .8rem; text-align: center; margin: 20px 0 0; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #d1c5ff; outline-offset: 3px; }
+@media (max-width: 420px) { .game { padding: 20px; } }

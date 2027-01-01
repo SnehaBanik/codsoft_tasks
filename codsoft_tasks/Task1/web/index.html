@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Number Guessing Game</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main class="game">
+  <div class="eyebrow">JAVA GAME PROJECT</div>
+  <h1>Number Guessing Game</h1>
+  <p class="subtitle">Find the secret number in 7 attempts.</p>
+  <section class="stats" aria-label="Game statistics">
+    <div><span>Round</span><strong id="round">1</strong></div>
+    <div><span>Score</span><strong id="score">0</strong></div>
+    <div><span>Wins</span><strong id="wins">0</strong></div>
+  </section>
+  <div class="attempt-label"><span>Attempts left</span><strong id="remaining">7 / 7</strong></div>
+  <div class="track" role="progressbar" aria-label="Attempts remaining" aria-valuemin="0" aria-valuemax="7" aria-valuenow="7" id="track"><div id="bar"></div></div>
+  <p id="message" role="status" aria-live="polite">Guess a number between 1 and 100!</p>
+  <form id="guessForm">
+    <label for="guess">Your guess</label>
+    <input id="guess" type="number" min="1" max="100" step="1" required placeholder="Enter 1–100" autocomplete="off">
+    <button id="submit" type="submit">Check guess</button>
+  </form>
+  <div class="actions">
+    <button id="next" type="button" hidden>Next round</button>
+    <button id="restart" type="button">Restart game</button>
+  </div>
+  <p class="foot">Fewer attempts, more points.</p>
+</main>
+</body>
+</html>
